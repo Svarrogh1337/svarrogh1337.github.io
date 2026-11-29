@@ -1,48 +1,48 @@
 {
-  "updated": "2026-11-28T19:17:04.300Z",
+  "updated": "2026-11-29T01:44:54.358Z",
   "sample": false,
   "tracks": [
     {
-      "name": "I See Something Blue",
-      "artist": "Super Simple Songs",
-      "url": "https://open.spotify.com/track/3gY9yDMADlMzP2VRGXCXtg",
-      "image": "https://i.scdn.co/image/ab67616d00004851fec2c463d8f9c0260a7c898e",
-      "played_at": "2026-11-28T19:06:24.928Z"
+      "name": "Night Witches",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/1xBRGN41DWx2vwNFY5CvGe",
+      "image": "https://i.scdn.co/image/ab67616d00004851735eecca68d3bb03e2e35a75",
+      "played_at": "2026-11-28T20:25:16.605Z"
     },
     {
-      "name": "Life - Radio Edit",
-      "artist": "Haddaway",
-      "url": "https://open.spotify.com/track/5ep8e1ZbIjtUajhcsskkpb",
-      "image": "https://i.scdn.co/image/ab67616d0000485111dd4c0e55e78ffbf805d27b",
-      "played_at": "2026-11-28T12:06:33.156Z"
+      "name": "Templars",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/0MxqiUhIbMwIEOYTgdNbxb",
+      "image": "https://i.scdn.co/image/ab67616d000048516eac0f8a647143a6cd7c6912",
+      "played_at": "2026-11-28T20:22:20.007Z"
     },
     {
-      "name": "Nightmare",
-      "artist": "Avenged Sevenfold",
-      "url": "https://open.spotify.com/track/4UEo1b0wWrtHMC8bVqPiH8",
-      "image": "https://i.scdn.co/image/ab67616d00004851c34064a3c5e4a25892a091f3",
-      "played_at": "2026-11-28T12:02:20.815Z"
+      "name": "Soldier of Heaven",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/2c03eSv5IkwbDty49pKg1L",
+      "image": "https://i.scdn.co/image/ab67616d000048514973c03327b47148881afe9c",
+      "played_at": "2026-11-28T20:17:31.215Z"
     },
     {
-      "name": "4 AM",
-      "artist": "Scooter",
-      "url": "https://open.spotify.com/track/38tRwEHFX3Snux0cZWngRB",
-      "image": "https://i.scdn.co/image/ab67616d000048514999e3bdfabb08acf1f0c6bf",
-      "played_at": "2026-11-28T11:56:10.256Z"
+      "name": "Primo Victoria",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/5DbAOJ5dYW5A9xBhkeb33t",
+      "image": "https://i.scdn.co/image/ab67616d000048513614e26f0db450a2ed55a4ca",
+      "played_at": "2026-11-28T20:13:57.900Z"
     },
     {
-      "name": "Living on Video - Radio Edit",
-      "artist": "Pakito",
-      "url": "https://open.spotify.com/track/54c9wWo4ofRhVuwZjVtMNV",
-      "image": "https://i.scdn.co/image/ab67616d000048510db0e806c7d518a672a84a0e",
-      "played_at": "2026-11-28T11:48:20.969Z"
+      "name": "Berserker",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/36uTmaG8pmYQIPhWVPtPNE",
+      "image": "https://i.scdn.co/image/ab67616d00004851ddd45f9c933047f568982b53",
+      "played_at": "2026-11-28T20:11:24.799Z"
     },
     {
-      "name": "Burn It to the Ground",
-      "artist": "Nickelback",
-      "url": "https://open.spotify.com/track/1jq28NGw6wdtFKx8MBPy6C",
-      "image": "https://i.scdn.co/image/ab67616d0000485176780a4f7b1ae4ee1038b1f7",
-      "played_at": "2026-11-28T11:45:06.657Z"
+      "name": "To Hell and Back",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/1BrgjqSg9du0lj3TUMLluL",
+      "image": "https://i.scdn.co/image/ab67616d00004851735eecca68d3bb03e2e35a75",
+      "played_at": "2026-11-28T20:08:17.501Z"
     }
   ]
 }
