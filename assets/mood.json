@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-30T12:36:46.094Z",
+  "updated": "2026-12-01T05:17:47.349Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "Soldier of Heaven",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/2c03eSv5IkwbDty49pKg1L",
+      "image": "https://i.scdn.co/image/ab67616d000048514973c03327b47148881afe9c",
+      "played_at": "2026-11-30T12:53:02.815Z"
+    },
     {
       "name": "Primo Victoria",
       "artist": "Sabaton",
@@ -36,13 +43,6 @@
       "url": "https://open.spotify.com/track/1xBRGN41DWx2vwNFY5CvGe",
       "image": "https://i.scdn.co/image/ab67616d00004851735eecca68d3bb03e2e35a75",
       "played_at": "2026-11-28T20:25:16.605Z"
-    },
-    {
-      "name": "Templars",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/0MxqiUhIbMwIEOYTgdNbxb",
-      "image": "https://i.scdn.co/image/ab67616d000048516eac0f8a647143a6cd7c6912",
-      "played_at": "2026-11-28T20:22:20.007Z"
     }
   ]
 }
