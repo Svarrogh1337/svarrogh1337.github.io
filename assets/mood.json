@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-03T01:16:36.528Z",
+  "updated": "2026-12-04T03:42:39.461Z",
   "sample": false,
   "tracks": [
     {
-      "name": "Under Your Scars",
-      "artist": "Godsmack",
-      "url": "https://open.spotify.com/track/47wJ2fVFqYGVsmaMXFkG7h",
-      "image": "https://i.scdn.co/image/ab67616d00004851760605e88288999f4db3d96d",
-      "played_at": "2026-12-02T17:39:26.111Z"
+      "name": "Templars",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/1OtLNenkGkCDsVLGCgMtpj",
+      "image": "https://i.scdn.co/image/ab67616d00004851a24c8d0b679e242cd9960b46",
+      "played_at": "2026-12-03T22:45:14.876Z"
     },
     {
-      "name": "We Got the Moves",
+      "name": "God Fearing Man",
+      "artist": "Imminence",
+      "url": "https://open.spotify.com/track/2Uq8o3398JlRbWdpvObYii",
+      "image": "https://i.scdn.co/image/ab67616d00004851a403369f4a18977c959a59b5",
+      "played_at": "2026-12-03T16:24:08.172Z"
+    },
+    {
+      "name": "Heartclub",
       "artist": "Electric Callboy",
-      "url": "https://open.spotify.com/track/0W4N0KzHKWQp2Wn1Mf6uMa",
-      "image": "https://i.scdn.co/image/ab67616d000048517bd2dd6afff86e07b4fef398",
-      "played_at": "2026-12-02T17:35:40.007Z"
+      "url": "https://open.spotify.com/track/6fPSg0YuQCE9blVpANajuR",
+      "image": "https://i.scdn.co/image/ab67616d00004851c2647e4c1a5695a3bc5dac78",
+      "played_at": "2026-12-03T16:18:46.625Z"
     },
     {
-      "name": "Left Outside Alone",
-      "artist": "Malevolence",
-      "url": "https://open.spotify.com/track/3Nm61gQJ2eeO9YuSmdEGqu",
-      "image": "https://i.scdn.co/image/ab67616d0000485121ac2e5d2730276f4a933794",
-      "played_at": "2026-12-02T17:31:59.465Z"
+      "name": "Screaming Silence",
+      "artist": "Crimson Vale",
+      "url": "https://open.spotify.com/track/43vimT8DOIDlvbP5L2wp5G",
+      "image": "https://i.scdn.co/image/ab67616d000048517a17b8d1ce6843fb45dc3866",
+      "played_at": "2026-12-03T16:15:43.704Z"
     },
     {
-      "name": "Life is Beautiful",
-      "artist": "Sixx:A.M.",
-      "url": "https://open.spotify.com/track/6zW2lcSvb5RDzJEauHZHPS",
-      "image": "https://i.scdn.co/image/ab67616d00004851ac6e97c33626ffc56594967e",
-      "played_at": "2026-12-02T17:27:11.080Z"
+      "name": "Europapa",
+      "artist": "Joost",
+      "url": "https://open.spotify.com/track/0uHrMbMv3c78398pIANDqR",
+      "image": "https://i.scdn.co/image/ab67616d0000485127b0a7b998b2c2445ca06c32",
+      "played_at": "2026-12-03T16:10:39.475Z"
     },
     {
-      "name": "Waiting On The Sky To Change",
-      "artist": "STARSET, Breaking Benjamin, Judge & Jury",
-      "url": "https://open.spotify.com/track/7uDMF4Ae8vqI7U1jGTewD4",
-      "image": "https://i.scdn.co/image/ab67616d00004851f98960457d4515f816f50fbc",
-      "played_at": "2026-12-02T17:23:41.075Z"
-    },
-    {
-      "name": "Sacred",
-      "artist": "Parkway Drive",
-      "url": "https://open.spotify.com/track/0PJAnMvgWsrHpMfjvqMFcy",
-      "image": "https://i.scdn.co/image/ab67616d00004851547075c4a68bac90dcf7008f",
-      "played_at": "2026-12-02T17:19:39.222Z"
+      "name": "Crossing the Rubicon (feat. NOTHING MORE)",
+      "artist": "Sabaton, NOTHING MORE, Jonny Hawkins, Mark Vollelunga",
+      "url": "https://open.spotify.com/track/2EVeVyXH9mQ5IIGi9b3smP",
+      "image": "https://i.scdn.co/image/ab67616d000048511ab6d0a12340e209f63de1c7",
+      "played_at": "2026-12-03T16:08:04.445Z"
     }
   ]
 }
