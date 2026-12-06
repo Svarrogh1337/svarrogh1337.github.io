@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-06T04:47:36.720Z",
+  "updated": "2026-12-06T14:51:58.578Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "Crazy Bitch",
+      "artist": "Buckcherry",
+      "url": "https://open.spotify.com/track/3Lc65aYhtNRO19Fnq2oMb8",
+      "image": "https://i.scdn.co/image/ab67616d000048512935075362bd915384543963",
+      "played_at": "2026-12-06T13:17:12.222Z"
+    },
     {
       "name": "The Diary of Jane - Single Version",
       "artist": "Breaking Benjamin",
@@ -36,13 +43,6 @@
       "url": "https://open.spotify.com/track/0SSs4eICSuntmt4TcbcFx4",
       "image": "https://i.scdn.co/image/ab67616d00004851a267cdca877b24de9b7c7492",
       "played_at": "2026-12-04T12:46:28.430Z"
-    },
-    {
-      "name": "Elevator Operator",
-      "artist": "Electric Callboy",
-      "url": "https://open.spotify.com/track/7IMdcXJviU07tjoU7OlObD",
-      "image": "https://i.scdn.co/image/ab67616d00004851c2647e4c1a5695a3bc5dac78",
-      "played_at": "2026-12-04T12:42:06.152Z"
     }
   ]
 }
