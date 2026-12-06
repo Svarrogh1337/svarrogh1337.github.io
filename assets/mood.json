@@ -1,13 +1,41 @@
 {
-  "updated": "2026-12-06T14:51:58.578Z",
+  "updated": "2026-12-06T22:09:24.313Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "Pump It",
+      "artist": "Electric Callboy",
+      "url": "https://open.spotify.com/track/6emZMVNvIxW57fhxPlyxLp",
+      "image": "https://i.scdn.co/image/ab67616d000048517bd2dd6afff86e07b4fef398",
+      "played_at": "2026-12-06T17:39:03.947Z"
+    },
+    {
+      "name": "This Is The New Shit",
+      "artist": "Marilyn Manson",
+      "url": "https://open.spotify.com/track/5P13mfqn9o3ToFPTxowEgO",
+      "image": "https://i.scdn.co/image/ab67616d00004851dcca264f538d015a1c9733a5",
+      "played_at": "2026-12-06T17:36:16.663Z"
+    },
+    {
+      "name": "Silhouette",
+      "artist": "Malevolence",
+      "url": "https://open.spotify.com/track/3UVamG9rbbnWoppR07JqMh",
+      "image": "https://i.scdn.co/image/ab67616d00004851257e0c287703cd999fe2e368",
+      "played_at": "2026-12-06T17:32:01.971Z"
+    },
+    {
+      "name": "If It's All The Same To You",
+      "artist": "Malevolence",
+      "url": "https://open.spotify.com/track/2cueoLZf8lb1QUmEoyGRkj",
+      "image": "https://i.scdn.co/image/ab67616d0000485190a8df163c98f79f5f3579f7",
+      "played_at": "2026-12-06T17:27:37.682Z"
+    },
     {
       "name": "Crazy Bitch",
       "artist": "Buckcherry",
       "url": "https://open.spotify.com/track/3Lc65aYhtNRO19Fnq2oMb8",
       "image": "https://i.scdn.co/image/ab67616d000048512935075362bd915384543963",
-      "played_at": "2026-12-06T13:17:12.222Z"
+      "played_at": "2026-12-06T17:23:27.927Z"
     },
     {
       "name": "The Diary of Jane - Single Version",
@@ -15,34 +43,6 @@
       "url": "https://open.spotify.com/track/0faXHILILebCGnJBPU6KJJ",
       "image": "https://i.scdn.co/image/ab67616d000048515aa75a47afe2804e280bd149",
       "played_at": "2026-12-04T13:03:21.470Z"
-    },
-    {
-      "name": "Still Waiting",
-      "artist": "Electric Callboy, FRANK ZUMMO",
-      "url": "https://open.spotify.com/track/4omQCDK1Q3ypzkKHZmQaPt",
-      "image": "https://i.scdn.co/image/ab67616d00004851fb1880aafc057ff980b5960b",
-      "played_at": "2026-12-04T13:00:05.863Z"
-    },
-    {
-      "name": "So Cold - Remix",
-      "artist": "Breaking Benjamin",
-      "url": "https://open.spotify.com/track/4BJyt25nburVwbnESDeIc7",
-      "image": "https://i.scdn.co/image/ab67616d000048514500b37eb7046f29233099a0",
-      "played_at": "2026-12-04T12:57:30.530Z"
-    },
-    {
-      "name": "RATATATA",
-      "artist": "BABYMETAL, Electric Callboy",
-      "url": "https://open.spotify.com/track/4aFAacIs5qaxxWY3A7yKFw",
-      "image": "https://i.scdn.co/image/ab67616d00004851c2647e4c1a5695a3bc5dac78",
-      "played_at": "2026-12-04T12:53:02.074Z"
-    },
-    {
-      "name": "On Broken Glass",
-      "artist": "Malevolence",
-      "url": "https://open.spotify.com/track/0SSs4eICSuntmt4TcbcFx4",
-      "image": "https://i.scdn.co/image/ab67616d00004851a267cdca877b24de9b7c7492",
-      "played_at": "2026-12-04T12:46:28.430Z"
     }
   ]
 }
