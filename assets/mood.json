@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-07T05:06:35.417Z",
+  "updated": "2026-12-07T17:50:37.986Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "Catastrophist",
+      "artist": "Trivium",
+      "url": "https://open.spotify.com/track/3fnqNxjN7o0tJe7zOQZV68",
+      "image": "https://i.scdn.co/image/ab67616d000048512380b2db4e8b8510d0074cc4",
+      "played_at": "2026-12-07T11:09:24.364Z"
+    },
     {
       "name": "Pump It",
       "artist": "Electric Callboy",
@@ -36,13 +43,6 @@
       "url": "https://open.spotify.com/track/3Lc65aYhtNRO19Fnq2oMb8",
       "image": "https://i.scdn.co/image/ab67616d000048512935075362bd915384543963",
       "played_at": "2026-12-06T17:23:27.927Z"
-    },
-    {
-      "name": "The Diary of Jane - Single Version",
-      "artist": "Breaking Benjamin",
-      "url": "https://open.spotify.com/track/0faXHILILebCGnJBPU6KJJ",
-      "image": "https://i.scdn.co/image/ab67616d000048515aa75a47afe2804e280bd149",
-      "played_at": "2026-12-04T13:03:21.470Z"
     }
   ]
 }
