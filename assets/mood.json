@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-07T17:50:37.986Z",
+  "updated": "2026-12-08T05:53:11.503Z",
   "sample": false,
   "tracks": [
     {
-      "name": "Catastrophist",
-      "artist": "Trivium",
-      "url": "https://open.spotify.com/track/3fnqNxjN7o0tJe7zOQZV68",
-      "image": "https://i.scdn.co/image/ab67616d000048512380b2db4e8b8510d0074cc4",
-      "played_at": "2026-12-07T11:09:24.364Z"
-    },
-    {
-      "name": "Pump It",
+      "name": "We Got the Moves",
       "artist": "Electric Callboy",
-      "url": "https://open.spotify.com/track/6emZMVNvIxW57fhxPlyxLp",
+      "url": "https://open.spotify.com/track/0W4N0KzHKWQp2Wn1Mf6uMa",
       "image": "https://i.scdn.co/image/ab67616d000048517bd2dd6afff86e07b4fef398",
-      "played_at": "2026-12-06T17:39:03.947Z"
+      "played_at": "2026-12-07T19:16:33.058Z"
     },
     {
-      "name": "This Is The New Shit",
-      "artist": "Marilyn Manson",
-      "url": "https://open.spotify.com/track/5P13mfqn9o3ToFPTxowEgO",
-      "image": "https://i.scdn.co/image/ab67616d00004851dcca264f538d015a1c9733a5",
-      "played_at": "2026-12-06T17:36:16.663Z"
+      "name": "Waiting On The Sky To Change",
+      "artist": "STARSET, Breaking Benjamin, Judge & Jury",
+      "url": "https://open.spotify.com/track/7uDMF4Ae8vqI7U1jGTewD4",
+      "image": "https://i.scdn.co/image/ab67616d00004851f98960457d4515f816f50fbc",
+      "played_at": "2026-12-07T19:08:13.937Z"
     },
     {
-      "name": "Silhouette",
-      "artist": "Malevolence",
-      "url": "https://open.spotify.com/track/3UVamG9rbbnWoppR07JqMh",
-      "image": "https://i.scdn.co/image/ab67616d00004851257e0c287703cd999fe2e368",
-      "played_at": "2026-12-06T17:32:01.971Z"
+      "name": "A Work of Art",
+      "artist": "Ice Nine Kills, SHAVO",
+      "url": "https://open.spotify.com/track/3K7vovoUvysvYih4CNKIOc",
+      "image": "https://i.scdn.co/image/ab67616d000048512a044aa0553e062b94fcb128",
+      "played_at": "2026-12-07T19:02:53.266Z"
     },
     {
-      "name": "If It's All The Same To You",
-      "artist": "Malevolence",
-      "url": "https://open.spotify.com/track/2cueoLZf8lb1QUmEoyGRkj",
-      "image": "https://i.scdn.co/image/ab67616d0000485190a8df163c98f79f5f3579f7",
-      "played_at": "2026-12-06T17:27:37.682Z"
+      "name": "TANZNEID",
+      "artist": "Electric Callboy",
+      "url": "https://open.spotify.com/track/5IeePsTYSdFvadsHY0npqF",
+      "image": "https://i.scdn.co/image/ab67616d00004851fb20c4d9517ee644867b27cd",
+      "played_at": "2026-12-07T18:49:04.177Z"
     },
     {
-      "name": "Crazy Bitch",
-      "artist": "Buckcherry",
-      "url": "https://open.spotify.com/track/3Lc65aYhtNRO19Fnq2oMb8",
-      "image": "https://i.scdn.co/image/ab67616d000048512935075362bd915384543963",
-      "played_at": "2026-12-06T17:23:27.927Z"
+      "name": "Drums of War - Live at the Sydney Opera House",
+      "artist": "Parkway Drive",
+      "url": "https://open.spotify.com/track/69hjUTfuNXqXob9T8wsEmN",
+      "image": "https://i.scdn.co/image/ab67616d00004851c472aefe745a5d0e634970e7",
+      "played_at": "2026-12-07T18:43:40.322Z"
+    },
+    {
+      "name": "The Void - Live at the Sydney Opera House",
+      "artist": "Parkway Drive",
+      "url": "https://open.spotify.com/track/5cmd3fsSO25rjIOFtTxbpL",
+      "image": "https://i.scdn.co/image/ab67616d00004851c472aefe745a5d0e634970e7",
+      "played_at": "2026-12-07T18:41:25.900Z"
     }
   ]
 }
