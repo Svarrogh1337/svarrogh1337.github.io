@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-10T09:06:05.727Z",
+  "updated": "2026-12-11T04:57:49.984Z",
   "sample": false,
   "tracks": [
-    {
-      "name": "Curse",
-      "artist": "Architects",
-      "url": "https://open.spotify.com/track/6DLaYITCfzaNEAj0ZyGRad",
-      "image": "https://i.scdn.co/image/ab67616d00004851fa9cf0435132ff2a17ce9d86",
-      "played_at": "2026-12-10T07:56:07.456Z"
-    },
-    {
-      "name": "Breath",
-      "artist": "Breaking Benjamin",
-      "url": "https://open.spotify.com/track/4JXfNOePhdgMOI7KZ1L25U",
-      "image": "https://i.scdn.co/image/ab67616d000048515aa75a47afe2804e280bd149",
-      "played_at": "2026-12-10T07:53:11.365Z"
-    },
-    {
-      "name": "The Unforgiven 2",
-      "artist": "Neo Acoustix",
-      "url": "https://open.spotify.com/track/1L0E6COtw5KFd7PEb0RC3X",
-      "image": "https://i.scdn.co/image/ab67616d00004851c2b9a6d73ad1e3c4378dcb90",
-      "played_at": "2026-12-10T07:49:37.840Z"
-    },
-    {
-      "name": "Child in Time - 1995 Remaster",
-      "artist": "Deep Purple",
-      "url": "https://open.spotify.com/track/573Z2Dty5epeNgKsgoDOlr",
-      "image": "https://i.scdn.co/image/ab67616d00004851914d1e0ea2784475c457b7dc",
-      "played_at": "2026-12-10T07:45:58.138Z"
-    },
     {
       "name": "Tekkno Train",
       "artist": "Electric Callboy",
       "url": "https://open.spotify.com/track/1XK0SrwnujLMZv22WjVQU9",
       "image": "https://i.scdn.co/image/ab67616d000048517bd2dd6afff86e07b4fef398",
-      "played_at": "2026-12-10T07:35:49.721Z"
+      "played_at": "2026-12-10T21:11:06.049Z"
     },
     {
       "name": "Monsieur Moustache",
       "artist": "Electric Callboy",
       "url": "https://open.spotify.com/track/1iW1u32YAmDqd3br8hzyfy",
       "image": "https://i.scdn.co/image/ab67616d0000485192c9092dbe901151cb2784a5",
-      "played_at": "2026-12-10T07:32:57.034Z"
+      "played_at": "2026-12-10T21:08:13.124Z"
+    },
+    {
+      "name": "Jenny",
+      "artist": "NOTHING MORE",
+      "url": "https://open.spotify.com/track/2CASGo9Wmd6Dxrq3ygnRjf",
+      "image": "https://i.scdn.co/image/ab67616d00004851a6780d9c98263297fdeb544f",
+      "played_at": "2026-12-10T21:05:23.134Z"
+    },
+    {
+      "name": "We Got the Moves - Live 2022",
+      "artist": "Electric Callboy",
+      "url": "https://open.spotify.com/track/5gb0zsSB6LupbkFSMCYGRx",
+      "image": "https://i.scdn.co/image/ab67616d000048510d66695c1c25378eb65e1064",
+      "played_at": "2026-12-10T21:01:31.480Z"
+    },
+    {
+      "name": "No Love In LA",
+      "artist": "Palaye Royale",
+      "url": "https://open.spotify.com/track/5fxLDu6ZpG9TPZYWLSkNet",
+      "image": "https://i.scdn.co/image/ab67616d00004851ea00cf71bf14954c1e774643",
+      "played_at": "2026-12-10T20:57:45.441Z"
+    },
+    {
+      "name": "Catastrophist",
+      "artist": "Trivium",
+      "url": "https://open.spotify.com/track/3fnqNxjN7o0tJe7zOQZV68",
+      "image": "https://i.scdn.co/image/ab67616d000048512380b2db4e8b8510d0074cc4",
+      "played_at": "2026-12-10T20:54:28.244Z"
     }
   ]
 }
