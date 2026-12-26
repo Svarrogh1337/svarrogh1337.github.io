@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-26T17:05:55.640Z",
+  "updated": "2026-12-26T21:12:23.237Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "The Red Baron",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/0ePmfd8y7g4zs3E6ew7pDB",
+      "image": "https://i.scdn.co/image/ab67616d00004851b37a2bb117c7ae30ee77b6bd",
+      "played_at": "2026-12-26T21:09:17.014Z"
+    },
     {
       "name": "The Valley of Death",
       "artist": "Sabaton",
@@ -36,13 +43,6 @@
       "url": "https://open.spotify.com/track/5sNESr6pQfIhL3krM8CtZn",
       "image": "https://i.scdn.co/image/ab67616d000048517282412ad025c14f7039f516",
       "played_at": "2026-12-26T12:16:20.772Z"
-    },
-    {
-      "name": "Crawling",
-      "artist": "Linkin Park",
-      "url": "https://open.spotify.com/track/57BrRMwf9LrcmuOsyGilwr",
-      "image": "https://i.scdn.co/image/ab67616d00004851e2f039481babe23658fc719a",
-      "played_at": "2026-12-26T12:15:14.025Z"
     }
   ]
 }
