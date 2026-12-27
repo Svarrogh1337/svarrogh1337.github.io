@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-26T21:12:23.237Z",
+  "updated": "2026-12-27T03:20:41.375Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "Becoming",
+      "artist": "Volbeat",
+      "url": "https://open.spotify.com/track/0t7DV1EAMVC6y3LpW6IuLk",
+      "image": "https://i.scdn.co/image/ab67616d00004851108d3b26e2c2fd86c6c1b7ec",
+      "played_at": "2026-12-26T21:29:58.272Z"
+    },
+    {
+      "name": "Incense & Iron",
+      "artist": "Powerwolf",
+      "url": "https://open.spotify.com/track/5KDcHol0FbJZCmNivYabkJ",
+      "image": "https://i.scdn.co/image/ab67616d00004851083d73a9a1ae61daa3c2d83b",
+      "played_at": "2026-12-26T21:25:49.974Z"
+    },
+    {
+      "name": "In the Middle of the Night",
+      "artist": "Within Temptation",
+      "url": "https://open.spotify.com/track/35zwdnMhebt8gLF4WaCUMz",
+      "image": "https://i.scdn.co/image/ab67616d00004851bcb4a0f3772f0a25db7eb965",
+      "played_at": "2026-12-26T21:21:56.862Z"
+    },
+    {
+      "name": "Great War",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/4fmr8c3rh0dUKjw14UGfaH",
+      "image": "https://i.scdn.co/image/ab67616d00004851b37a2bb117c7ae30ee77b6bd",
+      "played_at": "2026-12-26T21:15:52.973Z"
+    },
     {
       "name": "The Red Baron",
       "artist": "Sabaton",
@@ -15,34 +43,6 @@
       "url": "https://open.spotify.com/track/4jqBlA2ZyD7njl3qglYwlN",
       "image": "https://i.scdn.co/image/ab67616d000048514973c03327b47148881afe9c",
       "played_at": "2026-12-26T14:42:03.853Z"
-    },
-    {
-      "name": "Bismarck - Live at The Great Tour",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/6K7SAwZlPYxxmlIP45XHH1",
-      "image": "https://i.scdn.co/image/ab6742d3000052b7d2998a21d08a001f11b756a8",
-      "played_at": "2026-12-26T14:34:55.141Z"
-    },
-    {
-      "name": "Tears Don't Fall",
-      "artist": "Bullet For My Valentine",
-      "url": "https://open.spotify.com/track/5pKCDm2fw4k6D6C5Rk646C",
-      "image": "https://i.scdn.co/image/ab67616d0000485154113df5ab7a69df8a44c37e",
-      "played_at": "2026-12-26T14:10:22.064Z"
-    },
-    {
-      "name": "Blind",
-      "artist": "Korn",
-      "url": "https://open.spotify.com/track/1pr9TZGOXeJUggIal1Wq3R",
-      "image": "https://i.scdn.co/image/ab67616d000048517153b1cf6ee990c2a9fa46cc",
-      "played_at": "2026-12-26T14:02:05.843Z"
-    },
-    {
-      "name": "Numb / Encore",
-      "artist": "JAŸ-Z, Linkin Park",
-      "url": "https://open.spotify.com/track/5sNESr6pQfIhL3krM8CtZn",
-      "image": "https://i.scdn.co/image/ab67616d000048517282412ad025c14f7039f516",
-      "played_at": "2026-12-26T12:16:20.772Z"
     }
   ]
 }
