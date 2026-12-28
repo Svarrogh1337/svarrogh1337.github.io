@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-28T00:24:18.621Z",
+  "updated": "2026-12-28T10:35:33.854Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "Between Angels And Insects",
+      "artist": "Papa Roach",
+      "url": "https://open.spotify.com/track/24z528iI9kZu5LbkLainjI",
+      "image": "https://i.scdn.co/image/ab67616d00004851985bf5ede2fe4a048ee85f28",
+      "played_at": "2026-12-27T18:09:57.433Z"
+    },
     {
       "name": "Another Life",
       "artist": "Motionless In White",
@@ -36,13 +43,6 @@
       "url": "https://open.spotify.com/track/0M3adYbGtyRHACP86dey1H",
       "image": "https://i.scdn.co/image/ab67616d0000485190b88187a9831d91f2438927",
       "played_at": "2026-12-27T17:46:49.854Z"
-    },
-    {
-      "name": "You Want a Battle? (Here's a War)",
-      "artist": "Bullet For My Valentine",
-      "url": "https://open.spotify.com/track/1KCAEG6JcsTzi8ddZzs0nk",
-      "image": "https://i.scdn.co/image/ab67616d00004851b3509575ce1e2399dc65e6da",
-      "played_at": "2026-12-27T17:38:26.928Z"
     }
   ]
 }
