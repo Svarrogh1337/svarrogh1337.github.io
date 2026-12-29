@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-29T14:11:45.366Z",
+  "updated": "2026-12-29T21:39:13.114Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "The Last Battle",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/1bFqR0U34tRKz0AS7kVPG0",
+      "image": "https://i.scdn.co/image/ab67616d00004851def9d35fda9fc158c8c67040",
+      "played_at": "2026-12-29T19:48:41.403Z"
+    },
+    {
+      "name": "Uprising",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/0cajnv3diwVnb2KXv7hLVs",
+      "image": "https://i.scdn.co/image/ab67616d000048516c7afe9024bc69f7ea1956b2",
+      "played_at": "2026-12-29T19:44:47.904Z"
+    },
+    {
+      "name": "Hordes of Khan",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/275EXSVi2oyj4S5SPMo9qx",
+      "image": "https://i.scdn.co/image/ab67616d000048516eac0f8a647143a6cd7c6912",
+      "played_at": "2026-12-29T19:39:57.146Z"
+    },
+    {
+      "name": "Panzerkampf - Live, at Wacken, 2015",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/2IsVnMZL0hLIDxHHVR3SgJ",
+      "image": "https://i.scdn.co/image/ab67616d00004851e04744d9ce3cb7c7f53953d5",
+      "played_at": "2026-12-29T16:24:29.300Z"
+    },
+    {
+      "name": "Resist and Bite - Live, at Wacken, 2015",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/5jrEHAkPWZrMHQght4mlQI",
+      "image": "https://i.scdn.co/image/ab67616d00004851e04744d9ce3cb7c7f53953d5",
+      "played_at": "2026-12-29T16:16:42.989Z"
+    },
     {
       "name": "40:1 - Live, at Woodstock Festival",
       "artist": "Sabaton",
       "url": "https://open.spotify.com/track/3T4JMQv09rSSV3KDrUqeFP",
       "image": "https://i.scdn.co/image/ab67616d0000485147051c0f8192b20b38515d42",
       "played_at": "2026-12-29T13:35:43.794Z"
-    },
-    {
-      "name": "The Price Of A Mile - Live in Prague, 2020",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/39OeBkQMHyJeDgWMvfJJri",
-      "image": "https://i.scdn.co/image/ab67616d00004851f73e63b8f4a36eb7de704d5d",
-      "played_at": "2026-12-29T12:37:37.958Z"
-    },
-    {
-      "name": "Bismarck - Live in Prague, 2020",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/1FcWGMxWLqtb087MJenh09",
-      "image": "https://i.scdn.co/image/ab67616d00004851f73e63b8f4a36eb7de704d5d",
-      "played_at": "2026-12-29T12:30:56.671Z"
-    },
-    {
-      "name": "Ghost Division - Live in Prague, 2020",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/1nfM0O6K0J9Ir3FbZjOo5M",
-      "image": "https://i.scdn.co/image/ab67616d00004851f73e63b8f4a36eb7de704d5d",
-      "played_at": "2026-12-29T12:25:23.213Z"
-    },
-    {
-      "name": "Night Witches",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/1xBRGN41DWx2vwNFY5CvGe",
-      "image": "https://i.scdn.co/image/ab67616d00004851735eecca68d3bb03e2e35a75",
-      "played_at": "2026-12-29T12:15:55.223Z"
-    },
-    {
-      "name": "Templars",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/0MxqiUhIbMwIEOYTgdNbxb",
-      "image": "https://i.scdn.co/image/ab67616d000048516eac0f8a647143a6cd7c6912",
-      "played_at": "2026-12-29T12:12:01.571Z"
     }
   ]
 }
