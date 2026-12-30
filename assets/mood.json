@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-30T13:22:13.234Z",
+  "updated": "2026-12-30T20:58:08.177Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "Winged Hussars",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/3GmjovHcxz2yOZ7KHbyWG8",
+      "image": "https://i.scdn.co/image/ab67616d00004851def9d35fda9fc158c8c67040",
+      "played_at": "2026-12-30T20:50:41.853Z"
+    },
     {
       "name": "The Last Battle",
       "artist": "Sabaton",
@@ -36,13 +43,6 @@
       "url": "https://open.spotify.com/track/5jrEHAkPWZrMHQght4mlQI",
       "image": "https://i.scdn.co/image/ab67616d00004851e04744d9ce3cb7c7f53953d5",
       "played_at": "2026-12-29T16:16:42.989Z"
-    },
-    {
-      "name": "40:1 - Live, at Woodstock Festival",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/3T4JMQv09rSSV3KDrUqeFP",
-      "image": "https://i.scdn.co/image/ab67616d0000485147051c0f8192b20b38515d42",
-      "played_at": "2026-12-29T13:35:43.794Z"
     }
   ]
 }
