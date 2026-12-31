@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-30T20:58:08.177Z",
+  "updated": "2026-12-31T01:29:25.286Z",
   "sample": false,
   "tracks": [
+    {
+      "name": "Johnny B.",
+      "artist": "Down Low",
+      "url": "https://open.spotify.com/track/1ZxhFE6ggDlHHeCSNmEdIQ",
+      "image": "https://i.scdn.co/image/ab67616d00004851bc40c004fc3806935a2277b2",
+      "played_at": "2026-12-30T21:12:49.852Z"
+    },
+    {
+      "name": "Bismarck",
+      "artist": "Sabaton",
+      "url": "https://open.spotify.com/track/5145TnBtuqN2P0YwdwJQN6",
+      "image": "https://i.scdn.co/image/ab67616d000048512469a48a3ec0afc1ab7be2d7",
+      "played_at": "2026-12-30T20:58:29.413Z"
+    },
     {
       "name": "Winged Hussars",
       "artist": "Sabaton",
@@ -29,20 +43,6 @@
       "url": "https://open.spotify.com/track/275EXSVi2oyj4S5SPMo9qx",
       "image": "https://i.scdn.co/image/ab67616d000048516eac0f8a647143a6cd7c6912",
       "played_at": "2026-12-29T19:39:57.146Z"
-    },
-    {
-      "name": "Panzerkampf - Live, at Wacken, 2015",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/2IsVnMZL0hLIDxHHVR3SgJ",
-      "image": "https://i.scdn.co/image/ab67616d00004851e04744d9ce3cb7c7f53953d5",
-      "played_at": "2026-12-29T16:24:29.300Z"
-    },
-    {
-      "name": "Resist and Bite - Live, at Wacken, 2015",
-      "artist": "Sabaton",
-      "url": "https://open.spotify.com/track/5jrEHAkPWZrMHQght4mlQI",
-      "image": "https://i.scdn.co/image/ab67616d00004851e04744d9ce3cb7c7f53953d5",
-      "played_at": "2026-12-29T16:16:42.989Z"
     }
   ]
 }
