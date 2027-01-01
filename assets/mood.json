@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-31T19:13:41.806Z",
+  "updated": "2027-01-01T01:44:06.480Z",
   "sample": false,
   "tracks": [
     {
-      "name": "It's a Rainy Day",
-      "artist": "Ice Mc",
-      "url": "https://open.spotify.com/track/7KVWhxk8Sjxt0aPAY7pAe5",
-      "image": "https://i.scdn.co/image/ab67616d00004851d4985f496f9830a9fda732de",
-      "played_at": "2026-12-31T19:10:34.154Z"
+      "name": "Pink Pony Club",
+      "artist": "Chappell Roan",
+      "url": "https://open.spotify.com/track/6zGwH38pwC8rJn1exKPEvs",
+      "image": "https://i.scdn.co/image/ab6742d3000052b7d95b20a0ad43616075bb3c21",
+      "played_at": "2026-12-31T19:52:04.286Z"
     },
     {
-      "name": "Time Is Tickin - Extended Version",
-      "artist": "C-Block, Franky Miller",
-      "url": "https://open.spotify.com/track/1a4O0FyxKZQn50W6ZkPXTQ",
-      "image": "https://i.scdn.co/image/ab67616d00004851e40008302aa9d5cce6149a16",
-      "played_at": "2026-12-31T19:06:19.216Z"
+      "name": "Run Away With Me",
+      "artist": "Carly Rae Jepsen",
+      "url": "https://open.spotify.com/track/1COaoa0ClAVGgUtwi5dMbt",
+      "image": "https://i.scdn.co/image/ab6742d3000052b78a8916dedbf16183f0ce5420",
+      "played_at": "2026-12-31T19:48:02.716Z"
     },
     {
-      "name": "Johnny B, Pt. 2 - New Remix Version",
-      "artist": "Down Low",
-      "url": "https://open.spotify.com/track/5w9fHbQDp6fZhngBa6sVnO",
-      "image": "https://i.scdn.co/image/ab67616d00004851bc40c004fc3806935a2277b2",
-      "played_at": "2026-12-31T19:01:14.269Z"
-    },
-    {
-      "name": "Dreams - Single Version",
-      "artist": "Nana, Booya Family",
-      "url": "https://open.spotify.com/track/2tiY8SJCwB4y1NaqQDyOSm",
-      "image": "https://i.scdn.co/image/ab67616d00004851d27386d7f0c9d033fd2cbd2e",
-      "played_at": "2026-12-31T18:55:58.997Z"
-    },
-    {
-      "name": "United",
+      "name": "Happy People",
       "artist": "Prince Ital Joe",
-      "url": "https://open.spotify.com/track/4HO3L8fKtx8GWUJf2USuzM",
+      "url": "https://open.spotify.com/track/2ICOf9mMEbibXKbAVb6O7i",
       "image": "https://i.scdn.co/image/ab67616d000048510a71c7ff81c404645cb0e46d",
-      "played_at": "2026-12-31T18:52:06.643Z"
+      "played_at": "2026-12-31T19:43:00.739Z"
     },
     {
-      "name": "Save Me",
-      "artist": "Morandi, Helene",
-      "url": "https://open.spotify.com/track/1xAf6nszbEjrTBzaGpNNx9",
-      "image": "https://i.scdn.co/image/ab6742d3000052b7ba6adc00037a6c142631ed7f",
-      "played_at": "2026-12-31T18:48:02.010Z"
+      "name": "Angels (Love Is The Answer)",
+      "artist": "Morandi",
+      "url": "https://open.spotify.com/track/1S4TYGigD4mdQCwKGIkj89",
+      "image": "https://i.scdn.co/image/ab6742d3000052b7af0f18c12227e9587e2b2080",
+      "played_at": "2026-12-31T19:38:58.542Z"
+    },
+    {
+      "name": "(Crack It) Something Going On",
+      "artist": "Bomfunk MC's",
+      "url": "https://open.spotify.com/track/1tgeKMEHYBxVhMJyFMT66P",
+      "image": "https://i.scdn.co/image/ab6742d3000052b71794cd8b06b653320402a547",
+      "played_at": "2026-12-31T19:34:57.357Z"
+    },
+    {
+      "name": "Keep Movin - Radio Version",
+      "artist": "C-Block",
+      "url": "https://open.spotify.com/track/0nD01itxkXMQVo12edYUC1",
+      "image": "https://i.scdn.co/image/ab67616d0000485179035aa1fb97d196d7b41275",
+      "played_at": "2026-12-31T19:31:01.389Z"
     }
   ]
 }
